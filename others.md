@@ -3,7 +3,7 @@
 
 
 # book
-https://github.com/bojieli/ai-agent-book
+https://github.com/bojieli/ai-agent-book ***
 
 
 # IaC
@@ -45,6 +45,8 @@ https://github.com/reactive-resume/reactive-resume
 
 
 #  learning
+https://github.com/mattpocock/skills *** /teach
+
 https://github.com/HKUDS/DeepTutor
 https://github.com/wheresryan22/anatomy
 https://github.com/virgiliojr94/book-to-skill
@@ -55,8 +57,8 @@ https://github.com/Tencent/WeKnora
 
 
 # design
-https://github.com/nexu-io/open-design
-https://github.com/tt-a1i/archify
+https://github.com/nexu-io/open-design  ***
+https://github.com/tt-a1i/archify ***
 
 
 # xxx
